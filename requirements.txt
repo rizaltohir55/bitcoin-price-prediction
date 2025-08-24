@@ -1,0 +1,5 @@
+pandas
+twelvedata
+scikit-learn
+tensorflow
+joblib
